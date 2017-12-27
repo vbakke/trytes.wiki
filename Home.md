@@ -8,6 +8,7 @@ Some treat 6 trits as a tryte.\
 (Just as there were 7-bits and 8-bits bytes at the beginning of time.)
 
 Here we'll use the `tryte3`, `tryte5` and `tryte6` to indicate which tryte we are talking about. 
+If the word `tryte` is used, it should mean trytes or trinary in general.
 
 # How do we fit the square peg in the round hole?
 We need to both put square pegs in round holes, as well as the round pegs in the square holes.
