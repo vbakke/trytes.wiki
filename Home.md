@@ -1,5 +1,5 @@
 # trytes
-Converting between trytes and bytes
+This prject is currently discussing how to convert between trytes and bytes in a good way, that may be implemented in most programming languages. 
 
 # What's a tryte?
 Some treat 3 trits as a tryte.\
@@ -21,5 +21,7 @@ There's going to be some wasted space, no matter how we solve this.
 * tryte6 can hold values 0-728
 
 One cannot convert down this chain, without restricting the input.
+
+[[/images/trytes_and_bytes.png|Bytes and trytes as square pegs and round holes]]
 
 Adding two-bytes Unicode does not help. It just creates another step in the pyramid, with same drawback when moving the opposite direction.
