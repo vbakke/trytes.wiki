@@ -24,4 +24,4 @@ One cannot convert down this chain, without restricting the input.
 
 [[/images/trytes_and_bytes.png|Bytes and trytes as square pegs and round holes]]
 
-Adding two-bytes Unicode does not help. It just creates another step in the pyramid, with same drawback when moving the opposite direction.
+Adding two-bytes Unicode does not help. It just creates a bigger square box outside the tryte6, an an even bigger tryte12 around the byte16 box again. When reverting back to a "smaller size", same problem appears.
